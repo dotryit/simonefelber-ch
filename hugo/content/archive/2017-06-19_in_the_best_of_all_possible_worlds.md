@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2017-06-19"
 title = "...in the best of all possible worlds!"
 draft = false

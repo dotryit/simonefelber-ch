@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2017-06-22"
 title = "Eidgenössisches Jodlerfest in Brig"
 draft = false

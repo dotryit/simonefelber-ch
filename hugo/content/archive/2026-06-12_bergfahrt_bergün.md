@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2026-06-12"
 title = "Bergfahrt Bergün"
 draft = false

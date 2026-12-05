@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2018-08-04"
 title = "Die Urkraft im Jodel"
 draft = false

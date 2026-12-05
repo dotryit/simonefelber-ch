@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2017-11-12"
 title = "Musik im Gottesdienst"
 draft = false

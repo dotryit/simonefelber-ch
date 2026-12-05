@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2017-12-24"
 title = "Pastoralmesse in C"
 draft = false

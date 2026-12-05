@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2020-01-12"
 title = "Magnificat"
 draft = false

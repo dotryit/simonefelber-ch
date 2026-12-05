@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2020-10-22"
 title = "Eine Stimme haben"
 draft = false

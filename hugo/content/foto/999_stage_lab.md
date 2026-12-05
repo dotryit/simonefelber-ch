@@ -1,4 +1,4 @@
-﻿+++
++++
 weigth = 999
 image = "stage-lab.jpg"
 alt = "Stage Lab"

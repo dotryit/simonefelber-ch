@@ -1,4 +1,4 @@
-languageCode = "de-ch"
+locale = "de-ch"
 title = "Simone Felber"
 baseurl = "http://www.simonefelber.ch/"
 theme = "singlepage"

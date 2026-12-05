@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2020-05-26"
 title = "Jodeln und Connected Singing"
 remark = "Verschoben auf 2021"

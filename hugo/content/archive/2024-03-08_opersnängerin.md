@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2024-03-08"
 title = "Die Opernsängerin"
 draft = false

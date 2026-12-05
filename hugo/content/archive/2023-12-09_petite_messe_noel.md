@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2023-12-09"
 title = "Messe de Minuit pour Noël"
 draft = false

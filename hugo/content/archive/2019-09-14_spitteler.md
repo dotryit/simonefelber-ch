@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2019-09-14"
 title = "Carl Spitteler 100 Jahre Literaturnobelpreis"
 draft = false

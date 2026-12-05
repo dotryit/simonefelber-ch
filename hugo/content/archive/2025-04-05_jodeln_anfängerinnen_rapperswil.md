@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2025-04-05"
 title = "Jodelworkshop in Rapperswil"
 

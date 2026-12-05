@@ -1,4 +1,4 @@
-﻿﻿+++
++++
 date = "2026-01-31"
 title = "döreschnuufe"
 draft = false

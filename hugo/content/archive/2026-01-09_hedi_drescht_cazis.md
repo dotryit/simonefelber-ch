@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2026-01-09"
 title = "hedi drescht & duodendron"
 draft = false

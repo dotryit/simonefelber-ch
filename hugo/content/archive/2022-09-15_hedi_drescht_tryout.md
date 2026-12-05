@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2022-09-15"
 title = "Residenzshowing: Fetter Vetter & Oma Hommage x hedi drescht"
 draft = false

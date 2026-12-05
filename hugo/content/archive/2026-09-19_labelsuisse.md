@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2026-09-19"
 title = "Label Suisse Festival Lausanne"
 draft = false

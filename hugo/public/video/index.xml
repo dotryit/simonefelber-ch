@@ -1,46 +1,50 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Videoes on Simone Felber</title>
-    <link>http://www.simonefelber.ch/video/</link>
-    <description>Recent content in Videoes on Simone Felber</description>
-    <generator>Hugo 0.125.1</generator>
-    <language>de-ch</language>
-    <atom:link href="http://www.simonefelber.ch/video/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title></title>
-      <link>http://www.simonefelber.ch/video/140_bluemli/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://www.simonefelber.ch/video/140_bluemli/</guid>
-      <description>Ha ame ne Ort es Blüemeli gseh</description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://www.simonefelber.ch/video/150_matter_reloaded/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://www.simonefelber.ch/video/150_matter_reloaded/</guid>
-      <description>Matter Reloaded: Dr Dings</description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://www.simonefelber.ch/video/160_stadt_x_land/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://www.simonefelber.ch/video/160_stadt_x_land/</guid>
-      <description>Stadt x Land: James Varghese x Simone Felber</description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://www.simonefelber.ch/video/170_typisch_volksmusik/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://www.simonefelber.ch/video/170_typisch_volksmusik/</guid>
-      <description>Typisch Volksmusik: Balascht // Raucher vor de Klinik</description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://www.simonefelber.ch/video/180_l%C3%A4ndlerorchester_aal%C3%A4hne/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://www.simonefelber.ch/video/180_l%C3%A4ndlerorchester_aal%C3%A4hne/</guid>
-      <description>Simone Felbers Ländlerorchester: aalähne // Kamera und Schnitt: Christian Felber</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Videoes on Simone Felber</title>
+		<link>http://www.simonefelber.ch/video/</link>
+		<description>Recent content in Videoes on Simone Felber</description>
+		<generator>Hugo</generator>
+		<language>de-ch</language>
+		
+		
+		
+		
+			<atom:link href="http://www.simonefelber.ch/video/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>http://www.simonefelber.ch/video/140_bluemli/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://www.simonefelber.ch/video/140_bluemli/</guid>
+				<description>&lt;p&gt;Ha ame ne Ort es Blüemeli gseh&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://www.simonefelber.ch/video/150_matter_reloaded/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://www.simonefelber.ch/video/150_matter_reloaded/</guid>
+				<description>&lt;p&gt;Matter Reloaded: Dr Dings&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://www.simonefelber.ch/video/160_stadt_x_land/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://www.simonefelber.ch/video/160_stadt_x_land/</guid>
+				<description>&lt;p&gt;Stadt x Land: James Varghese x Simone Felber&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://www.simonefelber.ch/video/170_typisch_volksmusik/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://www.simonefelber.ch/video/170_typisch_volksmusik/</guid>
+				<description>&lt;p&gt;Typisch Volksmusik: Balascht // Raucher vor de Klinik&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://www.simonefelber.ch/video/180_l%C3%A4ndlerorchester_aal%C3%A4hne/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://www.simonefelber.ch/video/180_l%C3%A4ndlerorchester_aal%C3%A4hne/</guid>
+				<description>&lt;p&gt;Simone Felbers Ländlerorchester: aalähne // Kamera und Schnitt: &lt;a href=&#34;https://www.mign.ch/&#34; target=&#34;_blank&#34;&gt;Christian Felber&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

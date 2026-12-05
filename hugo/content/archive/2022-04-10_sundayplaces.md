@@ -1,4 +1,4 @@
-﻿﻿﻿+++
++++
 date = "2022-04-10"
 title = "Sunday Places"
 draft = false

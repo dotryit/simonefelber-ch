@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2019-06-09"
 title = "Gottesdienst an Pfingsten"
 draft = false

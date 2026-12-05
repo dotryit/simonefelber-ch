@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2017-09-24"
 title = "Gottesdienst Bruder Klaus Emmen"
 draft = false

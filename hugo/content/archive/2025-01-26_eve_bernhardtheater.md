@@ -1,4 +1,4 @@
-﻿﻿+++
++++
 date = "2025-01-26"
 title = "Simone Felber & Echo vom Eierstock"
 draft = false

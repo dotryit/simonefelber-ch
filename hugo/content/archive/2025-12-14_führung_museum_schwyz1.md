@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2025-12-14"
 title = "Zwischen Tradition und Moderne: Alpenklänge neu gedacht"
 draft = false

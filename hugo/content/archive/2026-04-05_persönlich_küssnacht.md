@@ -1,4 +1,4 @@
-﻿﻿+++
++++
 date = "2026-04-05"
 title = "zu Gast bei SRF Persönlich"
 draft = false

@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2019-08-27"
 title = "Lucerne Festival in den Strassen"
 draft = false

@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2027-01-17"
 title = "Feministisch Jodeln"
 draft = false

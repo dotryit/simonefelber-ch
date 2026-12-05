@@ -1,4 +1,4 @@
-﻿﻿+++
++++
 date = "2026-09-03"
 title = "OU Jodelfest Goldrain 2026"
 draft = false

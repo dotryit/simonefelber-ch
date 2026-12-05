@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2027-04-19"
 title = "Internationale Jugendchorwoche"
 draft = false

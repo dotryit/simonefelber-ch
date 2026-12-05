@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2017-09-23"
 title = "Collegium Vocale"
 draft = false

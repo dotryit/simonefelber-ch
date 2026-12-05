@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2023-11-18"
 title = "äinigermasse dehäi - ausverkauft"
 draft = false

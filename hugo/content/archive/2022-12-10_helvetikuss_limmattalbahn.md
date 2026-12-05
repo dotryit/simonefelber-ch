@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2022-12-10"
 title = "Duo Lapsus mit «Circus Helveticus»"
 draft = false

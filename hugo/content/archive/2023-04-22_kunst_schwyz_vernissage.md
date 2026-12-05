@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2023-04-22"
 title = "Kunst Schwyz Vernissage"
 draft = false

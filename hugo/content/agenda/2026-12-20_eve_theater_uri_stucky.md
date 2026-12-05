@@ -1,4 +1,4 @@
-﻿﻿+++
++++
 date = "2026-12-20"
 title = "Echo vom Eierstock"
 draft = false

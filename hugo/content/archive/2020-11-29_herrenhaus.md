@@ -1,4 +1,4 @@
-﻿﻿+++
++++
 date = "2020-11-29"
 title = "Herrenhaus Grafenort"
 remark = "Verschoben auf 07. März 2021"

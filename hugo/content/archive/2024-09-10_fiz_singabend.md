@@ -1,4 +1,4 @@
-﻿+++
++++
 date = "2024-09-10"
 title = "Herbstsingen im F*iZ"
 draft = false

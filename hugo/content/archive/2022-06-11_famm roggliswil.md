@@ -1,4 +1,4 @@
-﻿﻿+++
++++
 date = "2022-06-11"
 title = "s'"
 draft = false
